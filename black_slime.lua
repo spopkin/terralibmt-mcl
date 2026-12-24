@@ -31,7 +31,7 @@ mobs:register_mob("terralibmt:black_slime", {
 
 mobs:spawn({
 	name = "terralibmt:black_slime",
-	nodes = {"mcl_core:stone", "terralibmt:stone_rough"},
+	nodes = {terralibmt_mcl.resource_default.stone, "terralibmt:stone_rough"},
 	active_object_count = 1,
 	max_height = -32,
         chance = 6000

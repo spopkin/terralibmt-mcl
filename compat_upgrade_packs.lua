@@ -4,9 +4,9 @@ if minetest.get_modpath("upgrade_packs") then
 	minetest.register_craft({
 		output = "upgrade_packs:hp_10",
 		recipe = {
-			{"terralibmt:heart_crystal", "mcl_core:goldblock", "terralibmt:heart_crystal"},
-			{"mcl_core:goldblock", "vessels:steel_bottle", "mcl_core:goldblock"},
-			{"terralibmt:heart_crystal", "mcl_core:goldblock", "terralibmt:heart_crystal"},
+			{"terralibmt:heart_crystal", terralibmt_mcl.resource_default.goldblock, "terralibmt:heart_crystal"},
+			{terralibmt_mcl.resource_default.goldblock, "vessels:steel_bottle", terralibmt_mcl.resource_default.goldblock},
+			{"terralibmt:heart_crystal", terralibmt_mcl.resource_default.goldblock, "terralibmt:heart_crystal"},
 		}
 	})
 end
@@ -17,9 +17,9 @@ if minetest.get_modpath("more_up_packs") then
 	minetest.register_craft({
 		output = "more_up_packs:hp_20",
 		recipe = {
-			{"terralibmt:life_fruit", "mcl_core:goldblock", "terralibmt:life_fruit"},
-			{"mcl_core:goldblock", "upgrade_packs:hp_10", "mcl_core:goldblock"},
-			{"terralibmt:life_fruit", "mcl_core:goldblock", "terralibmt:fire_fruit"},
+			{"terralibmt:life_fruit", terralibmt_mcl.resource_default.goldblock, "terralibmt:life_fruit"},
+			{terralibmt_mcl.resource_default.goldblock, "upgrade_packs:hp_10", terralibmt_mcl.resource_default.goldblock},
+			{"terralibmt:life_fruit", terralibmt_mcl.resource_default.goldblock, "terralibmt:fire_fruit"},
 		}
 	})
 end

@@ -1,6 +1,8 @@
 -- Load files
 local modpath = minetest.get_modpath("terralibmt")
 
+dofile(modpath.."/compat_vars.lua")
+
 dofile(modpath.."/fungus.lua")
 dofile(modpath.."/gems.lua")
 dofile(modpath.."/fire_stone.lua")
@@ -40,7 +42,7 @@ minetest.register_craft({
 	output = "mcl_core:torch 4",
 	recipe = {
 		{"terralibmt:gel_clump"},
-		{"mcl_core:stick"},
+		{terralibmt_mcl.resource_default.stick},
 	}
 })
 
@@ -48,30 +50,30 @@ minetest.register_node("terralibmt:stone_rough", {
 	description = ("Rough Stone"),
 	tiles = {"terralibmt_stone_rough.png"},
 	groups = {cracky = 2, stone = 1},
-	drop = "mcl_core:cobble",
-	sounds = mcl_sounds.node_sound_stone_defaults(),
+	drop = terralibmt_mcl.resource_default.cobble,
+	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_node("terralibmt:stone_bumpy", {
 	description = ("Bumpy Stone"),
 	tiles = {"terralibmt_stone_bumpy.png"},
 	groups = {cracky = 2, stone = 1},
-	drop = "mcl_core:cobble",
-	sounds = mcl_sounds.node_sound_stone_defaults(),
+	drop = terralibmt_mcl.resource_default.cobble,
+	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_node("terralibmt:silt", {
 	description = ("Silt"),
 	tiles = {"terralibmt_silt.png"},
 	groups = {crumbly = 3, falling_node = 1, silt = 1},
-	sounds = mcl_sounds.node_sound_sand_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_sand_defaults(),
 	_tnt_loss = 2,
 })
 
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:silt",
-	wherein         = {"mcl_core:stone"},
+	wherein         = {terralibmt_mcl.resource_default.stone},
 	clust_scarcity  = 32 * 32 * 32,
 	clust_size      = 8,
 	y_max           = 31000,
@@ -91,7 +93,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:stone_rough",
-	wherein         = {"mcl_core:stone"},
+	wherein         = {terralibmt_mcl.resource_default.stone},
 	clust_scarcity  = 16 * 16 * 16,
 	clust_size      = 8,
 	y_max           = 31000,
@@ -110,7 +112,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:stone_bumpy",
-	wherein         = {"mcl_core:stone"},
+	wherein         = {terralibmt_mcl.resource_default.stone},
 	clust_scarcity  = 16 * 16 * 16,
 	clust_size      = 8,
 	y_max           = 31000,
@@ -129,7 +131,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type       = "scatter",
 	ore            = "terralibmt:stone_rough",
-	wherein        = "mcl_core:stone",
+	wherein        = terralibmt_mcl.resource_default.stone,
 	clust_scarcity = 16 * 16 * 16,
 	clust_num_ores = 27,
 	clust_size     = 6,

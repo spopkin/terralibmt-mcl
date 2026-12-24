@@ -9,7 +9,7 @@ minetest.register_node("terralibmt:fungus_yummy", {
 	walkable = false,
 	buildable_to = true,
 	groups = {mushroom = 1, snappy = 3, attached_node = 1, flammable = 1},
-	sounds = mcl_sounds.node_sound_leaves_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
 	on_use = minetest.item_eat(1),
 	selection_box = {
 		type = "fixed",

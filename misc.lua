@@ -14,15 +14,15 @@ minetest.register_node("terralibmt:tonic_bottle", {
 		fixed = {-0.25, -0.5, -0.25, 0.25, 0.3, 0.25}
 	},
 	groups = {vessel = 1, dig_immediate = 3, attached_node = 1},
-	sounds = mcl_sounds.node_sound_glass_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_glass_defaults(),
 })
 
 minetest.register_craft( {
 	output = "terralibmt:tonic_bottle 10",
 	recipe = {
-		{"mcl_core:obsidian", "", "mcl_core:obsidian"},
-		{"mcl_core:obsidian", "", "mcl_core:obsidian"},
-		{"", "mcl_core:obsidian", ""}
+		{terralibmt_mcl.resource_default.obsidian, "", terralibmt_mcl.resource_default.obsidian},
+		{terralibmt_mcl.resource_default.obsidian, "", terralibmt_mcl.resource_default.obsidian},
+		{"", terralibmt_mcl.resource_default.obsidian, ""}
 	}
 })
 
@@ -41,7 +41,7 @@ minetest.register_craft( {
 		biomes = {"savanna"},
 		y_max = 31000,
 		y_min = 1,
-		decoration = "mcl_core:clay",
+		decoration = terralibmt_mcl.resource_default.clay,
 		place_offset_y = -1,
 		flags = "force_placement",
 	})
