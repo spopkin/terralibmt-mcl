@@ -3,7 +3,7 @@ minetest.register_node("terralibmt:drywall_block", {
 	tiles = {"terralibmt_drywall.png^terralibmt_drywall_overlay.png", "terralibmt_drywall.png^terralibmt_drywall_overlay.png", "terralibmt_drywall.png"},
 	groups = {cracky = 3, choppy = 3, drywall = 1},
 	drop = "terralibmt:drywall_chunk 4",
-	sounds = default.node_sound_stone_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:drywall_chunk", {
@@ -15,18 +15,18 @@ minetest.register_craftitem("terralibmt:drywall_chunk", {
 minetest.register_craft({
 	output = "terralibmt:drywall_block 4",
 	recipe = {
-		{"group:wood", "default:silver_sand", "group:wood"},
-		{"default:silver_sand", "terralibmt:silt", "default:silver_sand"},
-		{"group:wood", "default:silver_sand", "group:wood"},
+		{"group:wood", terralibmt_mcl.resource_default.silver_sand, "group:wood"},
+		{terralibmt_mcl.resource_default.silver_sand, "terralibmt:silt", terralibmt_mcl.resource_default.silver_sand},
+		{"group:wood", terralibmt_mcl.resource_default.silver_sand, "group:wood"},
 	}
 })
 
 minetest.register_craft({
 	output = "terralibmt:drywall_block 4",
 	recipe = {
-		{"default:silver_sand", "group:wood", "default:silver_sand"},
+		{terralibmt_mcl.resource_default.silver_sand, "group:wood", terralibmt_mcl.resource_default.silver_sand},
 		{"group:wood", "group:stone", "group:wood"},
-		{"default:silver_sand", "group:wood", "default:silver_sand"},
+		{terralibmt_mcl.resource_default.silver_sand, "group:wood", terralibmt_mcl.resource_default.silver_sand},
 	}
 })
 
@@ -61,7 +61,7 @@ for i = 1, #dyes do
 		is_ground_content = false,
 		drop = "terralibmt:drywall_chunk 4",
 	        groups = {cracky = 3, choppy = 3, drywall = 1},
-		sounds = default.node_sound_stone_defaults(),
+		sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
 	})
 
 	minetest.register_craftitem("terralibmt:wallpaper_" .. name .. "", {
@@ -73,6 +73,6 @@ for i = 1, #dyes do
 	minetest.register_craft({
 		type = "shapeless",
 		output = "terralibmt:wallpaper_" .. name .. "",
-		recipe = {"dye:" .. name .. "", "default:paper"}
+		recipe = {"dye:" .. name .. "", terralibmt_mcl.resource_default.paper}
 	})
 end

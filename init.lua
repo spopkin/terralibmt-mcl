@@ -3,7 +3,14 @@ local modpath = minetest.get_modpath("terralibmt")
 
 dofile(modpath.."/compat_vars.lua")
 
+dofile(modpath.."/dirt_nodes.lua")
+dofile(modpath.."/wallpaper.lua")
+dofile(modpath.."/forest.lua")
+dofile(modpath.."/tools.lua")
+
 dofile(modpath.."/fungus.lua")
+dofile(modpath.."/sparkle.lua")
+dofile(modpath.."/tree_stuff.lua")
 dofile(modpath.."/gems.lua")
 dofile(modpath.."/fire_stone.lua")
 dofile(modpath.."/living_tree.lua")
@@ -26,6 +33,7 @@ dofile(modpath.."/black_slime.lua")
 dofile(modpath.."/yellow_slime.lua")
 dofile(modpath.."/blue_slime.lua")
 dofile(modpath.."/green_slime.lua")
+dofile(modpath.."/wraith.lua")
 
 
 -- Mod Compatibility
@@ -39,7 +47,7 @@ minetest.register_craftitem("terralibmt:gel_clump", {
 })
 
 minetest.register_craft({
-	output = "mcl_core:torch 4",
+	output = terralibmt_mcl.resource_default.torch,
 	recipe = {
 		{"terralibmt:gel_clump"},
 		{terralibmt_mcl.resource_default.stick},

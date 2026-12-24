@@ -97,7 +97,7 @@ minetest.register_node("terralibmt:purple_sakura_vines", {
 	minetest.register_decoration({
 		name = "terralibmt:purple_sakura_tree",
 		deco_type = "schematic",
-		place_on = {"mcl_core:dirt_with_grass"},
+		place_on = {terralibmt_mcl.resource_default.dirt_with_grass},
 		sidelen = 16,
 		noise_params = {
 			offset = -0.0003,

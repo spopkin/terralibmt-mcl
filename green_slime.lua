@@ -31,7 +31,7 @@ mobs:register_mob("terralibmt:green_slime", {
 
 mobs:spawn({
 	name = "terralibmt:green_slime",
-	nodes = {"mcl_core:dirt_with_grass"},
+	nodes = {terralibmt_mcl.resource_default.dirt_with_grass},
 	active_object_count = 1,
         chance = 6000
 })

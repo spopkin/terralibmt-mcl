@@ -3,7 +3,7 @@ minetest.register_node("terralibmt:clay_red", {
 	tiles = {"terralibmt_clay_red_block.png"},
 	groups = {crumbly = 3},
 	drop = "terralibmt:clay_red_lump 4",
-	sounds = default.node_sound_dirt_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_dirt_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:clay_red_lump", {
@@ -14,7 +14,7 @@ minetest.register_craftitem("terralibmt:clay_red_lump", {
 	minetest.register_ore({
 		ore_type        = "blob",
 		ore             = "terralibmt:clay_red",
-		wherein         = {"default:dirt", "default:dirt_with_grass"},
+		wherein         = {terralibmt_mcl.resource_default.dirt, terralibmt_mcl.resource_default.dirt_with_grass},
 		clust_scarcity  = 24 * 24 * 24,
 		clust_size      = 5,
 		y_max           = 31000,
@@ -32,8 +32,8 @@ minetest.register_craftitem("terralibmt:clay_red_lump", {
 
 	minetest.register_ore({
 		ore_type        = "blob",
-		ore             = "default:cobble",
-		wherein         = {"default:dirt", "default:dirt_with_grass"},
+		ore             = terralibmt_mcl.resource_default.cobble,
+		wherein         = {terralibmt_mcl.resource_default.dirt, terralibmt_mcl.resource_default.dirt_with_grass},
 		clust_scarcity  = 16 * 16 * 16,
 		clust_size      = 5,
 		y_max           = 31000,

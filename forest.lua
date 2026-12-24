@@ -1,7 +1,7 @@
 	minetest.register_decoration({
 		name = "terralibmt:big_apple_tree",
 		deco_type = "schematic",
-		place_on = {"default:dirt_with_grass"},
+		place_on = {terralibmt_mcl.resource_default.dirt_with_grass},
 		sidelen = 16,
 		noise_params = {
 			offset = 0.0,
@@ -22,7 +22,7 @@
 	minetest.register_decoration({
 		name = "terralibmt:medium_apple_tree",
 		deco_type = "schematic",
-		place_on = {"default:dirt_with_grass"},
+		place_on = {terralibmt_mcl.resource_default.dirt_with_grass},
 		sidelen = 16,
 		noise_params = {
 			offset = 0.0,
@@ -51,7 +51,7 @@ minetest.register_node("terralibmt:daybloom", {
 	walkable = false,
 	buildable_to = true,
 	groups = {flower = 1, flora = 1, snappy = 3, attached_node = 1, color_yellow = 1, flammable = 1},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
 	selection_box = {
 		type = "fixed",
 		fixed = {-4 / 16, -0.5, -4 / 16, 4 / 16, -1 / 16, 4 / 16},
@@ -69,7 +69,7 @@ minetest.register_node("terralibmt:shrub", {
 	walkable = false,
 	buildable_to = true,
 	groups = {flora = 1, snappy = 3, attached_node = 1, flammable = 1},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 4 / 16, 6 / 16},
@@ -79,7 +79,7 @@ minetest.register_node("terralibmt:shrub", {
 	minetest.register_decoration({
 		name = "terralibmt:daybloom",
 		deco_type = "simple",
-		place_on = {"default:dirt_with_grass"},
+		place_on = {terralibmt_mcl.resource_default.dirt_with_grass},
 		sidelen = 16,
 		noise_params = {
 			offset = 0,
@@ -98,7 +98,7 @@ minetest.register_node("terralibmt:shrub", {
 	minetest.register_decoration({
 		name = "terralibmt:shrub",
 		deco_type = "simple",
-		place_on = {"default:dirt_with_grass"},
+		place_on = {terralibmt_mcl.resource_default.dirt_with_grass},
 		sidelen = 16,
 		noise_params = {
 			offset = 0,
