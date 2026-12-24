@@ -47,7 +47,7 @@ minetest.register_craftitem("terralibmt:gel_clump", {
 })
 
 minetest.register_craft({
-	output = terralibmt_mcl.resource_default.torch,
+	output = terralibmt_mcl.resource_default.torch .. " 4",
 	recipe = {
 		{"terralibmt:gel_clump"},
 		{terralibmt_mcl.resource_default.stick},
