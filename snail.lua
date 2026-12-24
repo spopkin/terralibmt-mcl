@@ -25,7 +25,7 @@ mobs:register_mob("terralibmt:snail", {
 	view_range = 15,
 	drops = {
 		{name = "terralibmt:insect_meat_raw", chance = 1, min = 0, max = 1},
-		{name = "default:silver_sandstone", chance = 5, min = 0, max = 1}
+		{name = "default:sandstone", chance = 5, min = 0, max = 1}
 	},
 	water_damage = 0,
 	lava_damage = 2,
@@ -41,7 +41,7 @@ mobs:register_mob("terralibmt:snail", {
 
 mobs:spawn({
 	name = "terralibmt:snail",
-	nodes = {"default:stone", "terralibmt:stone_bumpy", "terralibmt:stone_rough"},
+	nodes = {"mcl_core:stone", "terralibmt:stone_bumpy", "terralibmt:stone_rough"},
 	active_object_count = 1,
 	max_height = -32,
         chance = 12000
