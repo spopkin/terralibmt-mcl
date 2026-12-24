@@ -6,7 +6,7 @@ minetest.register_node("tlib_jungle:wicker", {
 	sunlight_propagates = true,
 	is_ground_content = false,
 	groups = {snappy = 1, oddly_breakable_by_hand = 2},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = mcl_sounds.node_sound_leaves_defaults(),
 })
 
 minetest.register_node("tlib_jungle:wicker_light", {
@@ -17,6 +17,6 @@ minetest.register_node("tlib_jungle:wicker_light", {
 	sunlight_propagates = true,
 	is_ground_content = false,
 	groups = {snappy = 1, oddly_breakable_by_hand = 2},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = mcl_sounds.node_sound_leaves_defaults(),
 	light_source = 12,
 })

@@ -6,18 +6,18 @@ minetest.register_craftitem("terralibmt:fire_stone", {
 minetest.register_craft( {
 	output = "terralibmt:fire_stone 4",
 	recipe = {
-		{"group:stone", "default:obsidian", "group:stone"},
-		{"default:obsidian", "bucket:bucket_lava", "default:obsidian"},
-		{"group:stone", "default:obsidian", "group:stone"}
+		{"group:stone", "mcl_core:obsidian", "group:stone"},
+		{"mcl_core:obsidian", "bucket:bucket_lava", "mcl_core:obsidian"},
+		{"group:stone", "mcl_core:obsidian", "group:stone"}
 	}
 })
 
 minetest.register_craft( {
 	output = "terralibmt:fire_brick 4",
 	recipe = {
-		{"terralibmt:fire_stone", "default:brick", "terralibmt:fire_stone"},
-		{"default:brick", "bucket:bucket_lava", "default:brick"},
-		{"terralibmt:fire_stone", "default:brick", "terralibmt:fire_stone"}
+		{"terralibmt:fire_stone", "mcl_core:brick", "terralibmt:fire_stone"},
+		{"mcl_core:brick", "bucket:bucket_lava", "mcl_core:brick"},
+		{"terralibmt:fire_stone", "mcl_core:brick", "terralibmt:fire_stone"}
 	}
 })
 
@@ -43,7 +43,7 @@ minetest.register_node("terralibmt:fire_brick", {
 		},
 	},
 	is_ground_content = false,
-	sounds = default.node_sound_stone_defaults(),
+	sounds = mcl_sounds.node_sound_stone_defaults(),
 	groups = {igniter = 2, cracky = 1, level = 2},
 	damage_per_second = 4,
 	light_source = 5,
@@ -60,7 +60,7 @@ minetest.register_node("terralibmt:fire_stone_block", {
 		},
 	},
 	is_ground_content = false,
-	sounds = default.node_sound_stone_defaults(),
+	sounds = mcl_sounds.node_sound_stone_defaults(),
 	groups = {igniter = 2, cracky = 1, level = 2},
 	damage_per_second = 4,
 	light_source = 5,

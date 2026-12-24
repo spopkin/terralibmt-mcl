@@ -1,27 +1,27 @@
 minetest.register_node("terralibmt:heart_crystal", {
 	description = ("Heart Crystal"),
 	drawtype = "plantlike",
-	tiles = {"terralibmt_heart_crystal.png"},
+	tiles = {"terralibmt_heart_crystal_placed.png"},
 	inventory_image = "terralibmt_heart_crystal.png",
 	wield_image = "terralibmt_heart_crystal.png",
 	paramtype = "light",
 	sunlight_propagates = true,
 	light_source = 4,
 	groups = {cracky = 2},
-	sounds = default.node_sound_glass_defaults(),
+	sounds = mcl_sounds.node_sound_glass_defaults(),
 	drop = {
 		max_items = 1,
 		items = {
 			{
-				items = {"terralibmt:heart_crystal_fragment 9"},
+				items = {"terralibmt:heart_crystal_fragment 3"},
 				rarity = 3,
 			},
 			{
-				items = {"terralibmt:heart_crystal_fragment 7"},
+				items = {"terralibmt:heart_crystal_fragment 2"},
 				rarity = 2,
 			},
 			{
-				items = {"terralibmt:heart_crystal_fragment 4"},
+				items = {"terralibmt:heart_crystal_fragment"},
 			},
 		},
 	},
@@ -35,10 +35,10 @@ minetest.register_decoration({
 	name = "terralibmt:heart_crystal",
 	deco_type = "simple",
 
-	place_on = {"default:stone"},
+	place_on = {"mcl_core:stone"},
 	sidelen = 16,
 
-	fill_ratio = 0.00018, -- rarity
+	fill_ratio = 0.00025, -- rarity
 
 	y_max = -64,   -- BELOW ground
 	y_min = -31000,

@@ -3,7 +3,7 @@ minetest.register_node("terralibmt:dirt_with_roots", {
 	tiles = {"default_dirt.png^terralibmt_root_overlay.png"},
 	groups = {crumbly = 3, soil = 1},
 	drop = "terralibmt:cave_root",
-	sounds = default.node_sound_dirt_defaults(),
+	sounds = mcl_sounds.node_sound_dirt_defaults(),
 	_tnt_loss = 3,
 })
 
@@ -29,7 +29,7 @@ minetest.register_craft({
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:mud",
-	wherein         = {"default:stone"},
+	wherein         = {"mcl_core:stone"},
 	clust_scarcity  = 20 * 20 * 20,
 	clust_size      = 4,
 	y_max           = 31000,
@@ -47,8 +47,8 @@ minetest.register_ore({
 
 minetest.register_ore({
 	ore_type        = "blob",
-	ore             = "default:dirt",
-	wherein         = {"default:stone"},
+	ore             = "mcl_core:dirt",
+	wherein         = {"mcl_core:stone"},
 	clust_scarcity  = 16 * 16 * 16,
 	clust_size      = 5,
 	y_max           = 31000,
@@ -67,8 +67,8 @@ minetest.register_ore({
 
 minetest.register_ore({
 	ore_type        = "blob",
-	ore             = "default:dirt",
-	wherein         = {"default:stone"},
+	ore             = "mcl_core:dirt",
+	wherein         = {"mcl_core:stone"},
 	clust_scarcity  = 16 * 16 * 16,
 	clust_size      = 5,
 	y_max           = 31000,
@@ -87,7 +87,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type       = "scatter",
 	ore            = "terralibmt:dirt_with_roots",
-	wherein        = "default:dirt",
+	wherein        = "mcl_core:dirt",
 	clust_scarcity = 8 * 8 * 8,
 	clust_num_ores = 8,
 	clust_size     = 3,

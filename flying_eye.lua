@@ -22,10 +22,9 @@ mobs:register_mob("terralibmt:flying_eye", {
 	run_velocity = 5,
 	view_range = 18,
 --	drops = {
---		{name = "default:lava_source", chance = 3, min = 0, max = 2}
+--		{name = "mcl_core:lava_source", chance = 3, min = 0, max = 2}
 --	},
 	lava_damage = 2,
-	light_damage = 3,
 })
 
 -- where to spawn

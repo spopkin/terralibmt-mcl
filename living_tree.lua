@@ -4,7 +4,7 @@ minetest.register_node("terralibmt:living_tree", {
 	paramtype2 = "facedir",
 	is_ground_content = false,
 	groups = {tree = 1, choppy = 2, oddly_breakable_by_hand = 1, flammable = 3},
-	sounds = default.node_sound_wood_defaults(),
+	sounds = mcl_sounds.node_sound_wood_defaults(),
 
 	on_place = minetest.rotate_node
 })
@@ -16,7 +16,7 @@ minetest.register_node("terralibmt:living_tree_wood", {
 	tiles = {"terralibmt_living_tree_wood.png"},
 	is_ground_content = false,
 	groups = {choppy = 2, oddly_breakable_by_hand = 2, flammable = 3, wood = 1},
-	sounds = default.node_sound_wood_defaults(),
+	sounds = mcl_sounds.node_sound_wood_defaults(),
 })
 
 minetest.register_node("terralibmt:living_tree_leaves", {
@@ -30,11 +30,11 @@ minetest.register_node("terralibmt:living_tree_leaves", {
 	drop = {
 		max_items = 1,
 		items = {
-			{items = {"default:stick"}, rarity = 3},
+			{items = {"mcl_core:stick"}, rarity = 3},
 			{items = {"terralibmt:living_tree_leaves"}}
 		}
 	},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = mcl_sounds.node_sound_leaves_defaults(),
 
 	after_place_node = after_place_leaves,
 })
@@ -49,7 +49,7 @@ minetest.register_node("terralibmt:living_tree_vines", {
 	sunlight_propagates = true,
 	walkable = false,
 	groups = {snappy = 3, flammable = 3},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = mcl_sounds.node_sound_leaves_defaults(),
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 4 / 16, 6 / 16},
@@ -58,7 +58,7 @@ minetest.register_node("terralibmt:living_tree_vines", {
 
 minetest.register_decoration({
 	deco_type = "schematic",
-	place_on = "default:dirt_with_grass",
+	place_on = "mcl_core:dirt_with_grass",
 	sidelen = 16,
 	fill_ratio = 0.0001,
 	biomes = {"grassland"},

@@ -9,7 +9,7 @@ mobs:register_mob("terralibmt:piranha", {
 	hp_max = 16,
 	armor = 100,
 	fly = true,
-	fly_in = "default:water_source",
+	fly_in = "mcl_core:water_source",
 	collisionbox = {-0.25, -0.2, -0.25, 0.25, 0.2, 0.25},
 	visual_size = {x = 2, y = 2, z = 2},
 	visual = "mesh",
@@ -40,7 +40,7 @@ mobs:register_mob("terralibmt:piranha", {
 
 mobs:spawn({
 	name = "terralibmt:piranha",
-	nodes = {"default:water_source"},
+	nodes = {"mcl_core:water_source"},
 	active_object_count = 3,
         chance = 4000,
 	max_height = -64
@@ -65,7 +65,7 @@ mobs:register_mob("terralibmt:coelacanth", {
 	hp_max = 24,
 	armor = 80,
 	fly = true,
-	fly_in = "default:water_source",
+	fly_in = "mcl_core:water_source",
 	collisionbox = {-0.25, -0.2, -0.25, 0.25, 0.2, 0.25},
 	visual_size = {x = 4, y = 4, z = 7},
 	visual = "mesh",
@@ -96,7 +96,7 @@ mobs:register_mob("terralibmt:coelacanth", {
 
 mobs:spawn({
 	name = "terralibmt:coelacanth",
-	nodes = {"default:water_source"},
+	nodes = {"mcl_core:water_source"},
 	active_object_count = 1,
         chance = 4000,
 	max_height = -512

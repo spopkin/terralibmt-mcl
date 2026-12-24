@@ -23,7 +23,7 @@ mobs:register_mob("terralibmt:lava_eye", {
 	view_range = 18,
 	drops = {
 		{name = "terralibmt:fire_stone", chance = 1, min = 0, max = 2},
-		{name = "default:obsidian", chance = 2, min = 0, max = 1}
+		{name = "mcl_core:obsidian", chance = 2, min = 0, max = 1}
 	},
 	lava_damage = 0,
 })
@@ -32,7 +32,7 @@ mobs:register_mob("terralibmt:lava_eye", {
 
 mobs:spawn({
 	name = "terralibmt:lava_eye",
-	nodes = {"default:lava_source", "nether:rack", "nether:netherrack"},
+	nodes = {"mcl_core:lava_source", "nether:rack", "nether:netherrack"},
 	active_object_count = 1,
 	max_height = -512,
         chance = 10000

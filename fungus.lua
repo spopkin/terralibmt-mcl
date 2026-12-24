@@ -9,7 +9,7 @@ minetest.register_node("terralibmt:fungus_yummy", {
 	walkable = false,
 	buildable_to = true,
 	groups = {mushroom = 1, snappy = 3, attached_node = 1, flammable = 1},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = mcl_sounds.node_sound_leaves_defaults(),
 	on_use = minetest.item_eat(1),
 	selection_box = {
 		type = "fixed",
@@ -20,7 +20,7 @@ minetest.register_node("terralibmt:fungus_yummy", {
 	minetest.register_decoration({
 		name = "terralibmt:fungus_yummy",
 		deco_type = "simple",
-		place_on = {"default:dirt_with_grass"},
+		place_on = {"mcl_core:dirt_with_grass"},
 		sidelen = 16,
 		noise_params = {
 			offset = 0,
@@ -34,4 +34,5 @@ minetest.register_node("terralibmt:fungus_yummy", {
 		y_max = 31000,
 		y_min = 2,
 		decoration = "terralibmt:fungus_yummy",
+		param2 = 4,
 	})

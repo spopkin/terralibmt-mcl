@@ -22,7 +22,7 @@ mobs:register_mob("terralibmt:volcanite", {
 	view_range = 15,
 	drops = {
 		{name = "terralibmt:fire_stone", chance = 1, min = 0, max = 2},
-		{name = "default:obsidian", chance = 2, min = 0, max = 1}
+		{name = "mcl_core:obsidian", chance = 2, min = 0, max = 1}
 	},
 	water_damage = 1,
 	lava_damage = 0,
@@ -51,8 +51,8 @@ mobs:register_mob("terralibmt:volcanite", {
 
 mobs:spawn({
 	name = "terralibmt:volcanite",
-	nodes = {"default:stone", "nether:rack", "nether:netherrack"},
-	neighbors = {"group:fire", "default:lava_source"},
+	nodes = {"mcl_core:stone", "nether:rack", "nether:netherrack"},
+	neighbors = {"group:fire", "mcl_core:lava_source"},
 	active_object_count = 2,
 	max_height = -512,
         chance = 4000

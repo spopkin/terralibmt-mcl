@@ -4,24 +4,24 @@ if minetest.get_modpath("titanium") then
 		description = ("Titanstone"),
 		tiles = {"terralibmt_titanstone.png"},
 		groups = {cracky = 1, level = 2},
-		drop = "default:obsidian",
-		sounds = default.node_sound_stone_defaults(),
+		drop = "mcl_core:obsidian",
+		sounds = mcl_sounds.node_sound_stone_defaults(),
 	})
 
 	minetest.register_node("terralibmt:titanstone_brick", {
 		description = ("Titanstone Brick"),
 		tiles = {"terralibmt_titanstone_brick.png"},
 		groups = {cracky = 1, level = 2},
-		drop = "default:obsidian",
-		sounds = default.node_sound_stone_defaults(),
+		drop = "mcl_core:obsidian",
+		sounds = mcl_sounds.node_sound_stone_defaults(),
 	})
 
 	minetest.register_craft({
 		output = "terralibmt:titanstone 4",
 		recipe = {
-			{"default:obsidian", "default:obsidian", "default:obsidian"},
-			{"default:obsidian", "titanium:titanium", "default:obsidian"},
-			{"default:obsidian", "default:obsidian", "default:obsidian"},
+			{"mcl_core:obsidian", "mcl_core:obsidian", "mcl_core:obsidian"},
+			{"mcl_core:obsidian", "titanium:titanium", "mcl_core:obsidian"},
+			{"mcl_core:obsidian", "mcl_core:obsidian", "mcl_core:obsidian"},
 		}
 	})
 

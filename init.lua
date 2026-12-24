@@ -1,13 +1,7 @@
 -- Load files
 local modpath = minetest.get_modpath("terralibmt")
 
-dofile(modpath.."/dirt_nodes.lua")
-dofile(modpath.."/wallpaper.lua")
-dofile(modpath.."/forest.lua")
-dofile(modpath.."/tools.lua")
 dofile(modpath.."/fungus.lua")
-dofile(modpath.."/sparkle.lua")
-dofile(modpath.."/tree_stuff.lua")
 dofile(modpath.."/gems.lua")
 dofile(modpath.."/fire_stone.lua")
 dofile(modpath.."/living_tree.lua")
@@ -17,13 +11,11 @@ dofile(modpath.."/mud.lua")
 dofile(modpath.."/misc.lua")
 dofile(modpath.."/cave_roots.lua")
 dofile(modpath.."/heart_crystal.lua")
-dofile(modpath.."/bubble_crystal.lua")
 dofile(modpath.."/life_fruit.lua")
 
 -- Mobs
 
 dofile(modpath.."/volcanite.lua")
-dofile(modpath.."/snail.lua")
 dofile(modpath.."/lava_eye.lua")
 dofile(modpath.."/flying_eye.lua")
 dofile(modpath.."/cockroach.lua")
@@ -32,9 +24,6 @@ dofile(modpath.."/black_slime.lua")
 dofile(modpath.."/yellow_slime.lua")
 dofile(modpath.."/blue_slime.lua")
 dofile(modpath.."/green_slime.lua")
-dofile(modpath.."/wraith.lua")
-
-
 
 
 -- Mod Compatibility
@@ -48,10 +37,10 @@ minetest.register_craftitem("terralibmt:gel_clump", {
 })
 
 minetest.register_craft({
-	output = "default:torch 4",
+	output = "mcl_core:torch 4",
 	recipe = {
 		{"terralibmt:gel_clump"},
-		{"default:stick"},
+		{"mcl_core:stick"},
 	}
 })
 
@@ -59,30 +48,30 @@ minetest.register_node("terralibmt:stone_rough", {
 	description = ("Rough Stone"),
 	tiles = {"terralibmt_stone_rough.png"},
 	groups = {cracky = 2, stone = 1},
-	drop = "default:cobble",
-	sounds = default.node_sound_stone_defaults(),
+	drop = "mcl_core:cobble",
+	sounds = mcl_sounds.node_sound_stone_defaults(),
 })
 
 minetest.register_node("terralibmt:stone_bumpy", {
 	description = ("Bumpy Stone"),
 	tiles = {"terralibmt_stone_bumpy.png"},
 	groups = {cracky = 2, stone = 1},
-	drop = "default:cobble",
-	sounds = default.node_sound_stone_defaults(),
+	drop = "mcl_core:cobble",
+	sounds = mcl_sounds.node_sound_stone_defaults(),
 })
 
 minetest.register_node("terralibmt:silt", {
 	description = ("Silt"),
 	tiles = {"terralibmt_silt.png"},
 	groups = {crumbly = 3, falling_node = 1, silt = 1},
-	sounds = default.node_sound_sand_defaults(),
+	sounds = mcl_sounds.node_sound_sand_defaults(),
 	_tnt_loss = 2,
 })
 
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:silt",
-	wherein         = {"default:stone"},
+	wherein         = {"mcl_core:stone"},
 	clust_scarcity  = 32 * 32 * 32,
 	clust_size      = 8,
 	y_max           = 31000,
@@ -102,7 +91,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:stone_rough",
-	wherein         = {"default:stone"},
+	wherein         = {"mcl_core:stone"},
 	clust_scarcity  = 16 * 16 * 16,
 	clust_size      = 8,
 	y_max           = 31000,
@@ -121,7 +110,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type        = "blob",
 	ore             = "terralibmt:stone_bumpy",
-	wherein         = {"default:stone"},
+	wherein         = {"mcl_core:stone"},
 	clust_scarcity  = 16 * 16 * 16,
 	clust_size      = 8,
 	y_max           = 31000,
@@ -140,7 +129,7 @@ minetest.register_ore({
 minetest.register_ore({
 	ore_type       = "scatter",
 	ore            = "terralibmt:stone_rough",
-	wherein        = "default:stone",
+	wherein        = "mcl_core:stone",
 	clust_scarcity = 16 * 16 * 16,
 	clust_num_ores = 27,
 	clust_size     = 6,

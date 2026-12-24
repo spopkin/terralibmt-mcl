@@ -8,7 +8,7 @@ minetest.register_node("terralibmt:life_fruit_plant", {
 	sunlight_propagates = true,
 	light_source = 4,
 	groups = {snappy = 3},
-	sounds = default.node_sound_leaves_defaults(),
+	sounds = mcl_sounds.node_sound_leaves_defaults(),
 	drop = "terralibmt:life_fruit",
 	selection_box = {
 		type = "fixed",
