@@ -6,18 +6,18 @@ minetest.register_craftitem("terralibmt:fire_stone", {
 minetest.register_craft( {
 	output = "terralibmt:fire_stone 4",
 	recipe = {
-		{"group:stone", terralibmt_mcl.resource_default.obsidian, "group:stone"},
-		{terralibmt_mcl.resource_default.obsidian, "bucket:bucket_lava", terralibmt_mcl.resource_default.obsidian},
-		{"group:stone", terralibmt_mcl.resource_default.obsidian, "group:stone"}
+		{"group:stone", terralibmt.resource_default.obsidian, "group:stone"},
+		{terralibmt.resource_default.obsidian, "bucket:bucket_lava", terralibmt.resource_default.obsidian},
+		{"group:stone", terralibmt.resource_default.obsidian, "group:stone"}
 	}
 })
 
 minetest.register_craft( {
 	output = "terralibmt:fire_brick 4",
 	recipe = {
-		{"terralibmt:fire_stone", terralibmt_mcl.resource_default.brick, "terralibmt:fire_stone"},
-		{terralibmt_mcl.resource_default.brick, "bucket:bucket_lava", terralibmt_mcl.resource_default.brick},
-		{"terralibmt:fire_stone", terralibmt_mcl.resource_default.brick, "terralibmt:fire_stone"}
+		{"terralibmt:fire_stone", terralibmt.resource_default.brick, "terralibmt:fire_stone"},
+		{terralibmt.resource_default.brick, "bucket:bucket_lava", terralibmt.resource_default.brick},
+		{"terralibmt:fire_stone", terralibmt.resource_default.brick, "terralibmt:fire_stone"}
 	}
 })
 
@@ -43,7 +43,7 @@ minetest.register_node("terralibmt:fire_brick", {
 		},
 	},
 	is_ground_content = false,
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 	groups = {igniter = 2, cracky = 1, level = 2},
 	damage_per_second = 4,
 	light_source = 5,
@@ -60,7 +60,7 @@ minetest.register_node("terralibmt:fire_stone_block", {
 		},
 	},
 	is_ground_content = false,
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 	groups = {igniter = 2, cracky = 1, level = 2},
 	damage_per_second = 4,
 	light_source = 5,

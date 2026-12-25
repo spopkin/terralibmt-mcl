@@ -5,7 +5,7 @@ minetest.register_node("terralibmt:yellow_willow_tree", {
 	paramtype2 = "facedir",
 	is_ground_content = false,
 	groups = {tree = 1, choppy = 3, oddly_breakable_by_hand = 1, flammable = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_wood_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_wood_defaults(),
 
 	on_place = minetest.rotate_node
 })
@@ -17,7 +17,7 @@ minetest.register_node("terralibmt:yellow_willow_wood", {
 	tiles = {"terralibmt_yellow_willow_wood.png"},
 	is_ground_content = false,
 	groups = {choppy = 3, oddly_breakable_by_hand = 2, flammable = 3, wood = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_wood_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_wood_defaults(),
 })
 
 minetest.register_node("terralibmt:yellow_willow_leaves", {
@@ -35,7 +35,7 @@ minetest.register_node("terralibmt:yellow_willow_leaves", {
 			{items = {"terralibmt:yellow_willow_leaves"}}
 		}
 	},
-	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_leaves_defaults(),
 
 	after_place_node = after_place_leaves,
 })
@@ -56,7 +56,7 @@ minetest.register_node("terralibmt:yellow_willow_sapling", {
 	},
 	groups = {snappy = 2, dig_immediate = 3, flammable = 3,
 		attached_node = 1, sapling = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_leaves_defaults(),
 
 --	on_construct = function(pos)
 --		minetest.get_node_timer(pos):start(math.random(300, 1500))
@@ -87,7 +87,7 @@ minetest.register_node("terralibmt:yellow_willow_vines", {
 	walkable = false,
 	buildable_to = true,
 	groups = {snappy = 3, flammable = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_leaves_defaults(),
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 4 / 16, 6 / 16},

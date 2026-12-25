@@ -23,7 +23,7 @@ mobs:register_mob("terralibmt:lava_eye", {
 	view_range = 18,
 	drops = {
 		{name = "terralibmt:fire_stone", chance = 1, min = 0, max = 2},
-		{name = terralibmt_mcl.resource_default.obsidian, chance = 2, min = 0, max = 1}
+		{name = terralibmt.resource_default.obsidian, chance = 2, min = 0, max = 1}
 	},
 	lava_damage = 0,
 })

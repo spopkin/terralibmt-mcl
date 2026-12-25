@@ -2,7 +2,7 @@ minetest.register_node("terralibmt:mud", {
 	description = ("Mud"),
 	tiles = {"terralibmt_mud.png"},
 	groups = {crumbly = 3, soil = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_dirt_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_dirt_defaults(),
 	_tnt_loss = 3,
 })
 
@@ -11,12 +11,12 @@ minetest.register_node("terralibmt:mudstone", {
 	tiles = {"terralibmt_mudstone.png"},
 	is_ground_content = false,
 	groups = {cracky = 3, stone = 2},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 	_tnt_loss = 4,
 })
 
 minetest.register_craft({
 	type = "shapeless",
 	output = "terralibmt:mudstone",
-	recipe = {terralibmt_mcl.resource_default.cobble, "terralibmt:mud"}
+	recipe = {terralibmt.resource_default.cobble, "terralibmt:mud"}
 })

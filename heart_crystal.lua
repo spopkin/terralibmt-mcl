@@ -8,7 +8,7 @@ minetest.register_node("terralibmt:heart_crystal", {
 	sunlight_propagates = true,
 	light_source = 4,
 	groups = {cracky = 2},
-	sounds = terralibmt_mcl.sounds_default.node_sound_glass_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_glass_defaults(),
 	drop = {
 		max_items = 1,
 		items = {
@@ -35,7 +35,7 @@ minetest.register_decoration({
 	name = "terralibmt:heart_crystal",
 	deco_type = "simple",
 
-	place_on = {terralibmt_mcl.resource_default.stone},
+	place_on = {terralibmt.resource_default.stone},
 	sidelen = 16,
 
 	fill_ratio = 0.00018, -- rarity

@@ -1,9 +1,9 @@
-terralibmt_mcl = terralibmt_mcl or {}
+terralibmt = terralibmt or {}
 
-terralibmt_mcl.resource_default = {}
-terralibmt_mcl.sounds_default = {}
-terralibmt_mcl.corelib = {}
-terralibmt_mcl.upgrade_packs = "upgrade_packs"
+terralibmt.resource_default = {}
+terralibmt.sounds_default = {}
+terralibmt.corelib = {}
+terralibmt.upgrade_packs = "upgrade_packs"
 
 local mtg_default = {
 	brick="default:brick",
@@ -63,13 +63,15 @@ for _,mod in ipairs(mcl_modules) do
 end
 
 if use_mcl then
-	terralibmt_mcl.resource_default = mcl_core_default
-	terralibmt_mcl.sounds_default = mcl_sounds
-	terralibmt_mcl.corelib = core
-	terralibmt_mcl.add_plant_func = function(plant_id, definition) return false end -- replace default.register_plant with mcl_farming.add_plant wrapper.  Dummy for now.
+	terralibmt.resource_default = mcl_core_default
+	terralibmt.sounds_default = mcl_sounds
+	terralibmt.corelib = core
+	terralibmt.mobslib = mcl_mobs
+	terralibmt.add_plant_func = function(plant_id, definition) return false end -- replace default.register_plant with mcl_farming.add_plant wrapper.  Dummy for now.
 else
-	terralibmt_mcl.resource_default = mtg_default
-	terralibmt_mcl.sounds_default = default
-	terralibmt_mcl.corelib = minetest
-	terralibmt_mcl.add_plant_func = farming.register_plant --(identifier, full_grown, names, interval, chance)
+	terralibmt.resource_default = mtg_default
+	terralibmt.sounds_default = default
+	terralibmt.corelib = minetest
+	terralibmt.mobslib = mobs
+	terralibmt.add_plant_func = farming.register_plant --(identifier, full_grown, names, interval, chance)
 end

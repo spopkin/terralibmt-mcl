@@ -15,14 +15,14 @@ minetest.register_node("terralibmt:stone_with_gem", {
 		}
 	},
 	groups = {cracky = 1},
-	drop = terralibmt_mcl.resource_default.diamond,
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	drop = terralibmt.resource_default.diamond,
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_ore({
 	ore_type       = "scatter",
 	ore            = "terralibmt:stone_with_gem",
-	wherein        = terralibmt_mcl.resource_default.stone,
+	wherein        = terralibmt.resource_default.stone,
 	clust_scarcity = 17 * 17 * 17,
 	clust_num_ores = 4,
 	clust_size     = 3,
@@ -49,7 +49,7 @@ minetest.register_node("terralibmt:ruby_block", {
 	tiles = {"terralibmt_ruby_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:amber", {
@@ -71,7 +71,7 @@ minetest.register_node("terralibmt:amber_block", {
 	tiles = {"terralibmt_amber_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:emerald", {
@@ -93,7 +93,7 @@ minetest.register_node("terralibmt:emerald_block", {
 	tiles = {"terralibmt_emerald_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:topaz", {
@@ -115,7 +115,7 @@ minetest.register_node("terralibmt:topaz_block", {
 	tiles = {"terralibmt_topaz_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:sapphire", {
@@ -137,7 +137,7 @@ minetest.register_node("terralibmt:sapphire_block", {
 	tiles = {"terralibmt_sapphire_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:amethyst", {
@@ -159,7 +159,7 @@ minetest.register_node("terralibmt:amethyst_block", {
 	tiles = {"terralibmt_amethyst_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })
 
 minetest.register_craftitem("terralibmt:onyx", {
@@ -181,5 +181,5 @@ minetest.register_node("terralibmt:onyx_block", {
 	tiles = {"terralibmt_onyx_block.png"},
 	is_ground_content = false,
 	groups = {cracky = 1, level = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_stone_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_stone_defaults(),
 })

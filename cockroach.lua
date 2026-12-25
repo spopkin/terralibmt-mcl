@@ -39,7 +39,7 @@ mobs:register_mob("terralibmt:cockroach", {
 
 mobs:spawn({
 	name = "terralibmt:cockroach",
-	nodes = {terralibmt_mcl.resource_default.stone, terralibmt_mcl.resource_default.mossycobble},
+	nodes = {terralibmt.resource_default.stone, terralibmt.resource_default.mossycobble},
 	active_object_count = 2,
         chance = 6000,
 	max_height = 0

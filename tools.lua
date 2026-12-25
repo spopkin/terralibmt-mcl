@@ -36,8 +36,8 @@ minetest.register_tool("terralibmt:club_tree_spiked", {
 minetest.register_craft({
 	output = "terralibmt:club_tree_spiked",
 	recipe = {
-		{terralibmt_mcl.resource_default.flint, "group:tree", terralibmt_mcl.resource_default.flint},
-		{terralibmt_mcl.resource_default.flint, "group:tree", terralibmt_mcl.resource_default.flint},
+		{terralibmt.resource_default.flint, "group:tree", terralibmt.resource_default.flint},
+		{terralibmt.resource_default.flint, "group:tree", terralibmt.resource_default.flint},
 		{"", "group:stick", ""}
 	}
 })

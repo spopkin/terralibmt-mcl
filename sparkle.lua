@@ -4,7 +4,7 @@ minetest.register_node("terralibmt:sparkleblock", {
 	is_ground_content = false,
 	paramtype = "light",
 	groups = {cracky = 3, slippery = 9},
-	sounds = terralibmt_mcl.sounds_default.node_sound_ice_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_ice_defaults(),
 })
 
 minetest.register_node("terralibmt:sparkle_glitter_block", {
@@ -13,7 +13,7 @@ minetest.register_node("terralibmt:sparkle_glitter_block", {
 	is_ground_content = false,
 	paramtype = "light",
 	groups = {crumbly = 3, falling_node = 1, slippery = 6},
-	sounds = terralibmt_mcl.sounds_default.node_sound_snow_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_snow_defaults(),
 })
 
 minetest.register_node("terralibmt:sparkleglass", { --Sparkle glass cant be smelted from sparkleglitter
@@ -25,7 +25,7 @@ minetest.register_node("terralibmt:sparkleglass", { --Sparkle glass cant be smel
 	sunlight_propagates = true,
 	is_ground_content = false,
 	groups = {cracky = 3, oddly_breakable_by_hand = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_glass_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_glass_defaults(),
 	_tnt_loss = 2,
 })
 
@@ -56,7 +56,7 @@ minetest.register_node("terralibmt:sparkle_source", {
 	},
 	use_texture_alpha = "blend",
 	paramtype = "light",
-	light_source = terralibmt_mcl.corelib.LIGHT_MAX - 1,
+	light_source = terralibmt.corelib.LIGHT_MAX - 1,
 	walkable = false,
 	pointable = false,
 	diggable = false,
@@ -75,7 +75,7 @@ minetest.register_node("terralibmt:sparkle_source", {
 	liquid_renewable = false,
 	post_effect_color = {a = 190, r = 255, g = 210, b = 255},
 	groups = {sparkle = 1, liquid = 3, cools_lava = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_water_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_water_defaults(),
 })
 
 minetest.register_node("terralibmt:sparkle_flowing", {
@@ -107,7 +107,7 @@ minetest.register_node("terralibmt:sparkle_flowing", {
 	use_texture_alpha = "blend",
 	paramtype = "light",
 	paramtype2 = "flowingliquid",
-	light_source = terralibmt_mcl.corelib.LIGHT_MAX - 1,
+	light_source = terralibmt.corelib.LIGHT_MAX - 1,
 	walkable = false,
 	pointable = false,
 	diggable = false,
@@ -123,14 +123,14 @@ minetest.register_node("terralibmt:sparkle_flowing", {
 	post_effect_color = {a = 190, r = 255, g = 210, b = 255},
 	groups = {sparkle = 1, liquid = 3, not_in_creative_inventory = 1,
 		cools_lava = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_water_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_water_defaults(),
 })
 
 minetest.register_decoration({
 	name = "terralibmt:sparkle_cave",
 	deco_type = "schematic",
 
-	place_on = {terralibmt_mcl.resource_default, "terralibmt:stone_rough", "terralibmt:stone_bumpy"},
+	place_on = {terralibmt.resource_default, "terralibmt:stone_rough", "terralibmt:stone_bumpy"},
 	sidelen = 16,
 
 	fill_ratio = 0.0001, -- rarity
@@ -160,20 +160,20 @@ farming.register_plant("terralibmt:dream_wheat", {
 	inventory_image = "terralibmt_dream_wheat_seed.png",
 	steps = 8,
 	minlight = 13,
-	maxlight = terralibmt_mcl.corelib.LIGHT_MAX,
+	maxlight = terralibmt.corelib.LIGHT_MAX,
 --	fertility = {"grassland"},
 	groups = {food_wheat = 1, flammable = 4},
 	place_param2 = 3,
 })]]
 
-terralibmt_mcl.add_plant_func("terralibmt:dream_wheat", {
+terralibmt.add_plant_func("terralibmt:dream_wheat", {
 	description = ("Dream Wheat Seed"),
 	harvest_description = ("Dream Wheat"),
 	paramtype2 = "meshoptions",
 	inventory_image = "terralibmt_dream_wheat_seed.png",
 	steps = 8,
 	minlight = 13,
-	maxlight = terralibmt_mcl.corelib.LIGHT_MAX,
+	maxlight = terralibmt.corelib.LIGHT_MAX,
 	groups = {food_wheat = 1, flammable = 4},
 	place_param2 = 3,
 })

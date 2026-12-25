@@ -41,7 +41,7 @@ mobs:register_mob("terralibmt:snail", {
 
 mobs:spawn({
 	name = "terralibmt:snail",
-	nodes = {terralibmt_mcl.resource_default.stone, "terralibmt:stone_bumpy", "terralibmt:stone_rough"},
+	nodes = {terralibmt.resource_default.stone, "terralibmt:stone_bumpy", "terralibmt:stone_rough"},
 	active_object_count = 1,
 	max_height = -32,
         chance = 12000

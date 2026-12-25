@@ -5,7 +5,7 @@ minetest.register_node("terralibmt:purple_sakura_tree", {
 	paramtype2 = "facedir",
 	is_ground_content = false,
 	groups = {tree = 1, choppy = 3, oddly_breakable_by_hand = 1, flammable = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_wood_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_wood_defaults(),
 
 	on_place = minetest.rotate_node
 })
@@ -17,7 +17,7 @@ minetest.register_node("terralibmt:purple_sakura_wood", {
 	tiles = {"terralibmt_purple_sakura_wood.png"},
 	is_ground_content = false,
 	groups = {choppy = 3, oddly_breakable_by_hand = 2, flammable = 3, wood = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_wood_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_wood_defaults(),
 })
 
 minetest.register_node("terralibmt:purple_sakura_leaves", {
@@ -35,7 +35,7 @@ minetest.register_node("terralibmt:purple_sakura_leaves", {
 			{items = {"terralibmt:purple_sakura_leaves"}}
 		}
 	},
-	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_leaves_defaults(),
 
 	after_place_node = after_place_leaves,
 })
@@ -56,7 +56,7 @@ minetest.register_node("terralibmt:purple_sakura_sapling", {
 	},
 	groups = {snappy = 2, dig_immediate = 3, flammable = 3,
 		attached_node = 1, sapling = 1},
-	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_leaves_defaults(),
 
 --	on_construct = function(pos)
 --		minetest.get_node_timer(pos):start(math.random(300, 1500))
@@ -87,7 +87,7 @@ minetest.register_node("terralibmt:purple_sakura_vines", {
 	walkable = false,
 	buildable_to = true,
 	groups = {snappy = 3, flammable = 3},
-	sounds = terralibmt_mcl.sounds_default.node_sound_leaves_defaults(),
+	sounds = terralibmt.sounds_default.node_sound_leaves_defaults(),
 	selection_box = {
 		type = "fixed",
 		fixed = {-6 / 16, -0.5, -6 / 16, 6 / 16, 4 / 16, 6 / 16},
@@ -97,7 +97,7 @@ minetest.register_node("terralibmt:purple_sakura_vines", {
 	minetest.register_decoration({
 		name = "terralibmt:purple_sakura_tree",
 		deco_type = "schematic",
-		place_on = {terralibmt_mcl.resource_default.dirt_with_grass},
+		place_on = {terralibmt.resource_default.dirt_with_grass},
 		sidelen = 16,
 		noise_params = {
 			offset = -0.0003,
